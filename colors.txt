@@ -1,0 +1,19 @@
+/* === BRAND COLORS === */
+--color-primary-dark:      #1A3A2A;   /* Dark forest green — nav, footer, section BG */
+--color-primary-mid:       #2D5A3D;   /* Mid green — card overlays, accents */
+--color-accent-lime:       #AADD00;   /* Lime/yellow-green — CTAs, highlights, "Together" */
+--color-accent-lime-soft:  #C8E833;   /* Lighter lime — hover states, icon fills */
+
+/* === NEUTRALS === */
+--color-white:             #FFFFFF;   /* Cards, section backgrounds */
+--color-bg-light:          #F4F7F4;   /* Off-white page background */
+--color-bg-section:        #EEF2EE;   /* Alternate light section */
+--color-text-dark:         #111111;   /* Primary headings */
+--color-text-body:         #444444;   /* Body copy */
+--color-text-muted:        #888888;   /* Captions, labels, small text */
+--color-text-white:        #FFFFFF;   /* Text on dark/green backgrounds */
+
+/* === FUNCTIONAL === */
+--color-border:            #E0E6E0;   /* Card borders, dividers */
+--color-overlay-dark:      rgba(20, 50, 30, 0.75);  /* Image overlays */
+--color-card-active:       #AADD00;   /* Selected/featured card state */

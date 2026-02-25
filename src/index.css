@@ -1,0 +1,97 @@
+@import "tailwindcss";
+
+@theme {
+  /* Brand Colors from colors.txt */
+  --color-background: #F4F7F4;
+  --color-foreground: #111111;
+  --color-primary: #1A3A2A;
+  --color-primary-mid: #2D5A3D;
+  --color-primary-dark: #142A1E;
+  --color-accent: #AADD00;
+  --color-accent-soft: #C8E833;
+  --color-secondary: #EEF2EE;
+  --color-muted: #888888;
+  --color-text-body: #444444;
+  --color-border: #E0E6E0;
+  --color-card: #FFFFFF;
+  --color-card-hover: #F8FAF8;
+  --color-white: #FFFFFF;
+  --color-overlay-dark: rgba(20, 50, 30, 0.75);
+  --font-display: "Playfair Display", serif;
+  --font-body: "DM Sans", sans-serif;
+}
+
+@font-face {
+  font-family: 'Playfair Display';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/playfairdisplay/v37/nuFvD-vYSZviVYUb_rj3ij__anPXJzDwcbmjWBN2PKdFvXDXbtM.woff2) format('woff2');
+}
+
+@font-face {
+  font-family: 'DM Sans';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/dmsans/v15/rP2Hp2ywxg089UriCZOIHTWEBlwu8Q.woff2) format('woff2');
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--color-background);
+  color: var(--color-foreground);
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.gradient-text {
+  background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-mid) 50%, var(--color-accent) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.card-gradient {
+  background: linear-gradient(145deg, var(--color-card) 0%, var(--color-secondary) 100%);
+}
+
+.border-gradient {
+  border: 1px solid var(--color-border);
+  background: var(--color-card);
+}
+
+.glow {
+  box-shadow: 0 0 60px rgba(170, 221, 0, 0.1);
+}
+
+.line-clamp-2 {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* Dark section styling for footer and nav */
+.dark-section {
+  background-color: var(--color-primary);
+  color: #FFFFFF;
+}
+
+.dark-section .text-muted {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.dark-section a {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.dark-section a:hover {
+  color: var(--color-accent);
+}
